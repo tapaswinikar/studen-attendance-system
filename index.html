@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance system</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="container">
+    <h1>student Attendance System</h1>
+    <input type="text" id="studentName" placeholder="Enter student name">  
+ <div class="buttons">
+ <button onclick="markPresent()">Present</button>
+  <button onclick="markAbsent()">Absent</button>
+ </div>
+ <h2>Attendance List</h2>
+ <table>
+    <thead>
+          <tr>
+            <th>Name</th>
+            <th>Status</th>
+          </tr>
+    </thead>
+    <tbody id="attendancetable"></tbody>
+ </table>
+ <h3 id="summary"></h3>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

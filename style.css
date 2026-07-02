@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    margin:0;
+    font-family: Arial;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("https://images.unsplash.com/photo-1523240795612-9a054b0db644");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width: 750px;
+    padding: 30px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+    color: white;
+}
+
+h1{
+    text-align:center;
+    color:#030812;
+    margin-bottom:25px;
+}
+h1, h2, h3 {
+    color: black;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:2px solid #2575fc;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    margin-bottom:20px;
+}
+
+input:focus{
+    border-color:#6a11cb;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-bottom:25px;
+}
+
+button{
+    padding:12px 30px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    color:white;
+    transition:0.3s;
+}
+
+button:first-child{
+    background:#28a745;
+}
+
+button:last-child{
+    background:#dc3545;
+}
+
+button:hover{
+    transform:scale(1.05);
+    opacity:0.9;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background: black;
+    margin-top:15px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th{
+    background:#f02009;
+    color:black;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#030b13;
+}
+
+tr:hover{
+    background:greenyellow;
+}
+
+.Present{
+    color:green;
+    font-weight:bold;
+}
+
+.Absent{
+    color:red;
+    font-weight:bold;
+}
+
+#summary{
+    margin-top:20px;
+    text-align:center;
+    background:#b974b0;
+    color:rgb(185, 68, 68);
+    padding:12px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+}
